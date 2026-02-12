@@ -78,6 +78,3 @@ Esse projeto foi desenvolvido com foco em:
 Desenvolvedor com foco em evolução constante 💻🚀
 
 ---
-
-Se quiser adicionar animações, responsividade mobile ou integração com JavaScript, posso te mostrar como fazer isso também! 👀🔥
-::contentReference[oaicite:1]{index=1}
