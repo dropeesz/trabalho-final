@@ -35,6 +35,7 @@ trabalho-final/
 ├── imagens/
 │   └── (assets de imagem utilizados no layout)
 ├── index.html
+├── README.md
 └── style.css
 ```
 
